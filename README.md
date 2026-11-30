@@ -74,3 +74,39 @@ e enc como str vazios. Baseado no material de aula, deve-se verificar se o diret
 existe e é diretório e, em sendo verdadeiro, verificar se o arquivo existe (Para definir
 se o tipo da operação será w (write) ou a (append)) e gravar no arquivo o conteúdo
 da variável linha_cad.
+
+<br>
+
+## Parte 2
+
+**Questão 1 -** Resolver o exercício 38, gravando todos os valores num arquivo e, no final do arquivo, gravar o
+maior e o menor, deixando escrito qual é o maior e qual é o menor. A gravação do arquivo deve
+estar em um procedimento.
+> 38. Receba 100 números inteiros reais. Verifique e mostre o maior e o menor valor. Obs.: somente valores positivos.
+
+**Questão 2 -** Baseado na questão anterior, fazer um algoritmo modularizando que lê o arquivo de saída,
+número a número e, se na linha não tiver os termos maior ou menor (sejam só números), converter
+para inteiro, verificar se o número é múltiplo de 5 e, se for, gravar em outro arquivo.
+
+**Questão 3 -** Resolver o exercício 36, modularizando a operações. Deve- se ter uma função que calcule e
+retorne o fatorial de um número, pra função que calcule e retorne a divisão. Deve-se fazer um
+procedimento que grave cada termo do somatório num arquivo e, por fim, o resultado final.
+> 36. Receba um número N. Calcule e mostre a série 1 + 1/1! + 1/2! + ... + 1/N!
+
+<br>
+
+## Parte 3
+**Questão 1-** Resolver o exercício 31, gravando todos os valores num arquivo. Deve-se fazer um procedimento
+para gravação e caso o arquivo já exista, ele deve ser descartado e gravado do início novamente.
+> 31.Calcule e mostre o quadrado dos números 10 - 150.
+
+**Questão 2 -** Resolver o exercício 37, gravando todos os valores num arquivo. Deve-se fazer um procedimento
+para gravação, sendo que, o arquivo deve ser atualizado a cada termo gerado. Na gravação do
+primeiro termo, deve-se fazer uma verificação, caso o arquivo já exista, ele deve ser descartado e
+gravado do início novamente.
+> 37.Receba um número inteiro.Calcule e mostre a série de Fibonacci até o seu N'ésimo termo.
+
+**Questão 3 -** Em complemento ao enunciado anterior, fazer uma aplicação Python, que leia o arquivo com os
+termos da série de Fibonacci e imprima na tela só os números ímpares. A aplicação deve ter um
+procedimento de leitura, uma função que valide se o número é ímpar e retorne o número para ser
+impresso. Caso não seja ímpar, a função deve retornar -1, que não deve ser impresso em console.
